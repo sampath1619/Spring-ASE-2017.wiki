@@ -15,21 +15,22 @@ UML Class diagram for the below scenario: Chat application: A user can create an
 • Under each Milestone 5 tasks are created. 
 • Each task is assigned to its respective pipelines such as New Issue, Icebox, Backlog, In Progress,                  Review, Done and Closed. 
 
-https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Milestones.png
 
-https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Boards.png
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Milestones.png)
 
-https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Iteration1_Graph.png
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Boards.png)
 
-https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Iteration1_Issues.png
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Iteration1_Graph.png)
 
-https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Iteration2_Graph.png
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Iteration1_Issues.png)
 
-https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Iteration2_Issues.png
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Iteration2_Graph.png)
 
-https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Iteration3_Graph.png
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Iteration2_Issues.png)
 
-https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Iteration3_Issues.png
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Iteration3_Graph.png)
+
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Iteration3_Issues.png)
 
 **3.Creating wiki page**
 
