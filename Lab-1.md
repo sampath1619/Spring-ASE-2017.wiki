@@ -44,4 +44,4 @@ UML Class diagram for the below scenario: Chat application: A user can create an
 
 ![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/cloning-1.PNG)
 
-https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/cloning-2.PNG
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/cloning-2.PNG)
