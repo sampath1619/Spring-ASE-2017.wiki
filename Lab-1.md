@@ -1,6 +1,9 @@
 **# Welcome to the ASE Lab Assignment-1**
+
 Student Name: Sampath Gattu
+
 Student ID: 671847
+
 Class ID: 19
 
 **1.Draw class diagram in creately:**
@@ -32,8 +35,7 @@ UML Class diagram for the below scenario: Chat application: A user can create an
 
 ![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/Iteration3_Issues.png)
 
-**3.Creating wiki page**
 
 
-**4.Creating remote github repository**
+**3.Creating remote github repository**
 
