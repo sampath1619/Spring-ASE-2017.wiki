@@ -38,4 +38,10 @@ UML Class diagram for the below scenario: Chat application: A user can create an
 
 
 **3.Creating remote github repository**
+• New repository Spring-ASE-2017 is created in remote Github and is cloned to local machine.
+• Two folders Source and Documentation is created and the Lab1 Assignment documentation is placed in Documentation folder.
+• All these changes done in local machine is cloned to remote GitHub.
 
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/cloning-1.PNG)
+
+https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab1/Documentation/Images/cloning-2.PNG
