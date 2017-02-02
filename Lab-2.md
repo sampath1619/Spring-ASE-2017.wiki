@@ -1,7 +1,7 @@
 # Welcome to the ASE Lab Assignment-1
 
 Student Name: Sampath Gattu
-Student ID: 16231927
+
 Class ID: 26
 
 
