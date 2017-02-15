@@ -23,7 +23,7 @@ The main aim of this tutorial is to develop Android Application using Android St
 
 **Login Page**
 
-![Login](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/Login.png)
+![Login](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/Loginpage.png)
 
 * If the user has entered wrong username/password the Login will be failed and validations will be thrown.
 
