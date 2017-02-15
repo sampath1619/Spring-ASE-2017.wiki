@@ -43,4 +43,4 @@ The main aim of this tutorial is to develop Android Application using Android St
 
 * If the users enters all mandatory details in Login Page/Registration Page and clicks on Login he will be redirected to application interaction page and weather information is displayed.
 
-![Interaction page](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/App.png)
+![App](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/App.png)
