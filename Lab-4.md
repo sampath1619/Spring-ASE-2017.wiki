@@ -27,22 +27,22 @@ The main aim of this tutorial is to develop Android Application using Android St
 
 * If the user has entered wrong username/password the Login will be failed and validations will be thrown.
 
-![Login validation](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/Login%20validation.png)
+![Login validation](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/Login%20validation%20page.png)
 
 * If the user doesn't have an account, the he has to click on 'Not yet registered? Create one', then the user will be redirected to Registration Page.
 
-![Registration](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/Registration.png) 
+![Registration](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/Reg.png) 
 
 * The users enter Name,Email Id,Password and clicks on 'REGISTER'. If the user has not entered all the details the registration will be failed and he cannot proceed further. 
 
-![Reg validation](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/Registration%20validation.png)
+![Reg validation](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/Reg%20validation.png)
 
 * If the 'Password' and 'Confirm Password' doesn't match, registration will be failed and error is thrown.
 
-![Password match](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/Password%20match.png)
+![Password match](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/Password%20matchceck.png)
 
 * If the users enters all mandatory details in Login Page/Registration Page and clicks on Login he will be redirected to application interaction page and weather information is displayed.
 
-![App](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/App.png)
+![App](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/AppPage.png)
 
-![saf](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/App_1.png)
+
