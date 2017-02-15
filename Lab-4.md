@@ -18,7 +18,7 @@ The main aim of this tutorial is to develop Android Application using Android St
 * It takes the user's current location and displays the current weather using Yahoo Weather API.
 * Once LAB4 app in mobile is opened the user is prompted with Login page where he has to enter email id and password for successful login.
 
-                ![Home](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/HomePage.png)
+![Home](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB4/Documentation/Images/HomePage.png)
 
 
 **Login Page**
