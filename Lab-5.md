@@ -50,7 +50,7 @@ The application AndroidApp basically contains Login,Registration and Home page.
 
 * The below are the two screenshots of Map Location for image selected from Gallery and the image captured in Camera with different Addresses.
 
-![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab5/Documentation/Images/Final_Gallery.png)
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab5/Documentation/Images/Map_Gallery.png)
 
 ![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab5/Documentation/Images/Final_TakeImage.png)
 
