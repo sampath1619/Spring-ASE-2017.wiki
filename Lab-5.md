@@ -46,4 +46,14 @@ The application AndroidApp basically contains Login,Registration and Home page.
 
 * The Address field is either auto-filled (if GPS is on) by clicking on the 'AUTOFILL' button by using location manager or any manual address can be selected.
 
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab5/Documentation/Images/Autofill.png)
+
+* The below are the two screenshots of Map Location for image selected from Gallery and the image captured in Camera with different Addresses.
+
+### References
+
+http://stackoverflow.com
+
+https://console.developers.google.com/
+
 
