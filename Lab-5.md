@@ -44,7 +44,7 @@ The application AndroidApp basically contains Login,Registration and Home page.
 
 ![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab5/Documentation/Images/Registration_Gallery.png)
 
-* The Address field is either auto-filled (if GPS is on) by clicking on the 'AUTOFILL' button by using location manager or any manual address can be selected.
+* The Address field is either auto-filled (if GPS is on) by clicking on the 'AUTOFILL' button by using location manager or any it can be manually entered.
 
 ![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab5/Documentation/Images/Autofill.png)
 
@@ -55,5 +55,7 @@ The application AndroidApp basically contains Login,Registration and Home page.
 http://stackoverflow.com
 
 https://console.developers.google.com/
+
+https://developers.google.com/maps/documentation/android-api/marker
 
 
