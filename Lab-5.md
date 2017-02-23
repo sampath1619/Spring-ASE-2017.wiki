@@ -52,7 +52,7 @@ The application AndroidApp basically contains Login,Registration and Home page.
 
 ![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab5/Documentation/Images/gmap_Gallery.png)
 
-![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab5/Documentation/Images/Final_TakeImage.png)
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab5/Documentation/Images/gmap_TakeImage.png)
 
 ### References
 
