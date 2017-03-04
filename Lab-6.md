@@ -10,6 +10,13 @@ Class Id: **26**
 
 **Application Description:** 
 
+**Google Cardboard**
+* It utilizes cardboard and a pair of 40mm focal distance lenses to turn your phone into a virtual reality headset. It also uses magnets, velcro, and a rubber band to keep everything in place.
+
+Once put together, users set their phone into it and look through the lenses. In combination with compatible apps, this simple setup can turn interacting with your handset's screen into a seemingly real-world experience.
+
+
+
 Gorillas 360 video:  
 Gorillas are ground-dwelling, predominantly herbivorous apes that inhabit the forests of central Africa.
 
