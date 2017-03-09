@@ -46,4 +46,15 @@ Ionic application can be deployed on web using ionic serve command. On android d
 
 ![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab%207/Documentation/Images/Android%20Serach.jpg)
 
+Test Cases
+
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab%207/Documentation/Images/TestCases.jpg)
+
+## References
+1. http://stackoverflow.com  
+
+2. http://www.tutorialspoint.com/ionic/  
+
+3. http://ionicframework.com
+
 
