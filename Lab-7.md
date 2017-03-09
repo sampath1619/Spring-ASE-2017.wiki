@@ -30,9 +30,9 @@ Ionic application can be deployed on web using ionic serve command. On android d
 
 * The application my@ConnectFriends is a Chat Application where user can add friends and view already existing friends. The user can call or mail or text to Friends using this application. To develop this application used Firebase, which is used to develop high-quality apps. We can develop cloud messaging using Firebase.
 
-![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab%207/Documentation/Images/FriendsList.jpg)
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab%207/Documentation/Images/FriendsLists.jpg)
 
-![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab%207/Documentation/Images/FriendsDtls.jpg)
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/Lab%207/Documentation/Images/FriendsDtl.jpg)
 
 ## Android View:
 
