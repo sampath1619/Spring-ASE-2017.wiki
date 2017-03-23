@@ -32,6 +32,13 @@ WebStorm,HTML,CSS,AngularJS,BootStrap,NodeJS
 
 ![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB%209/Documentation/Images/Facebook%20Login.JPG)
 
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB%209/Documentation/Images/google%2B.JPG)
+
+* Home Page
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB%209/Documentation/Images/home.JPG)
+
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB%209/Documentation/Images/Mashup.JPG)
+
 
 
 
