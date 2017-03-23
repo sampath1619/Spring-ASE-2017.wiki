@@ -18,10 +18,12 @@ Application should have good UI/UX.<br/>
 
 ***
 
-**<u>API's Used:</u>**
+**<u>API's Used:</u>**<br/>
 Flickr Image Search,Face++
 
-**<u>Softwares/Tools Used</u>**
+**<u>Softwares/Tools Used</u>**<br/>
 WebStorm,HTML,CSS,AngularJS,BootStrap,NodeJS
+
+
 
 
