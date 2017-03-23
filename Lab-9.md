@@ -24,6 +24,14 @@ Flickr Image Search,Face++
 **<u>Softwares/Tools Used</u>**<br/>
 WebStorm,HTML,CSS,AngularJS,BootStrap,NodeJS
 
+* Index Page
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB%209/Documentation/Images/Index.JPG)
+
+* Login Page
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB%209/Documentation/Images/Login.JPG)
+
+![](https://github.com/sampath1619/Spring-ASE-2017/blob/master/LAB%209/Documentation/Images/Facebook%20Login.JPG)
+
 
 
 
